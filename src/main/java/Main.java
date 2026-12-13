@@ -19,14 +19,18 @@ class Main {
 
       try {
         switch (choice) {
-          case 1:
+        case 1:
             System.out.print("Podaj imię: ");
             String name = scanner.nextLine();
+            System.out.print("Podaj nazwisko: ");
+            String lastName = scanner.nextLine();
             System.out.print("Podaj wiek: ");
             int age = scanner.nextInt();
             scanner.nextLine();
+            System.out.print("Podaj datę urodzenia (np. 2002-05-14): ");
+            String birthDate = scanner.nextLine();
 
-            s.addStudent(new Student(name, age));
+            s.addStudent(new Student(name, lastName, age, birthDate));
             System.out.println("Student dodany.");
             break;
 
